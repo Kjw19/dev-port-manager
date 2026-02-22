@@ -74,36 +74,50 @@
 | **Linux** | `lsof` | `ps`, `/proc/pid/cwd` | `docker` CLI |
 | **Windows** | `netstat` + `tasklist` | `wmic` | `docker` CLI |
 
-## Getting Started
+## Quick Start
+
+### Method 1: npx (Recommended)
+
+설치 없이 한 줄로 바로 실행:
+
+```bash
+npx dev-port-manager
+```
+
+포트 지정:
+
+```bash
+npx dev-port-manager --port 8080
+```
+
+### Method 2: Global Install
+
+자주 사용한다면 글로벌 설치:
+
+```bash
+npm install -g dev-port-manager
+
+# 이후 어디서든 실행
+dpm
+# 또는
+dev-port-manager --port 3000
+```
+
+### Method 3: Git Clone
+
+직접 소스를 수정하고 싶다면:
+
+```bash
+git clone https://github.com/Kjw19/dev-port-manager.git
+cd dev-port-manager
+npm install
+npm run dev
+```
 
 ### Prerequisites
 
 - **Node.js** 18+
-- **npm** (or yarn, pnpm)
 - **Docker** (optional - Docker 기능 사용 시)
-
-### Installation
-
-```bash
-git clone https://github.com/kimjaewoo/dev-port-manager.git
-cd dev-port-manager
-npm install
-```
-
-### Development
-
-```bash
-npm run dev
-```
-
-http://localhost:3000 에서 대시보드를 확인할 수 있습니다.
-
-### Production Build
-
-```bash
-npm run build
-npm start
-```
 
 ## Project Structure
 

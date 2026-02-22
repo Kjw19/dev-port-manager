@@ -1,13 +1,45 @@
 {
   "name": "dev-port-manager",
   "version": "0.1.0",
-  "private": true,
+  "description": "Monitor and manage all development ports from a web dashboard",
+  "bin": {
+    "dev-port-manager": "./bin/cli.mjs",
+    "dpm": "./bin/cli.mjs"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "serve": "node bin/cli.mjs"
   },
+  "keywords": [
+    "port",
+    "manager",
+    "development",
+    "docker",
+    "process",
+    "monitor",
+    "dashboard",
+    "devtools"
+  ],
+  "author": "Kjw19",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kjw19/dev-port-manager.git"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "public/",
+    "next.config.ts",
+    "tsconfig.json",
+    "postcss.config.mjs",
+    "components.json",
+    "package.json",
+    "README.md"
+  ],
   "dependencies": {
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
